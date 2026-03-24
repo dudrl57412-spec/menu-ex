@@ -1,0 +1,64 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+/* 전체메뉴 */
+.gnb {
+  background-color: aqua;
+  padding: 10px 0;
+  padding-bottom: 0;
+}
+/* 메인메뉴 */
+.main-menu {
+  background-color: antiquewhite;
+  width: 400px;
+  display: flex;
+}
+.main-menu > li {
+  width: calc(100% / 4);
+  text-align: center;
+  background-color: aquamarine;
+  position: relative;
+}
+.main-menu > li > a {
+  display: block;
+  padding: 10px 0;
+  background-color: rgb(165, 165, 255);
+}
+/* 서브메뉴 */
+.sub-menu {
+  background-color: rgb(149, 56, 236);
+  /* padding: 10px 0; */
+  width: 100%;
+  position: absolute;
+  top: 42;
+  left: 0;
+  display: none;
+}
+.sub-menu > li > a {
+  display: block;
+  background-color: azure;
+  padding: 10px 0;
+}
+/* 호버시 서버메뉴 나오게하는 기능 */
+/* .main-menu:hover .sub-menu {
+  display: block;
+} */
+.main-menu > li:hover .sub-menu{
+display: block;
+}
+.main-menu > li:hover > a{
+    background-color: red;
+}
+.sub-menu > li:hover > a{
+    background-color: coral;
+}
