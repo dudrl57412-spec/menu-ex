@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+/* 상단 */
+.header {
+  display: flex;
+  background-color: antiquewhite;
+  width: 1200px;
+  height: 100px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+/* 로고영역 */
+.logo {
+  width: 250px;
+  height: 100px;
+  line-height: 100px;
+  background-color: aqua;
+  text-align: center;
+}
+/* 메뉴바 */
+.gnb {
+  /* background-color: aqua; */
+  padding: 40px 0;
+  /* padding-bottom: 0; */
+}
+/* 메인메뉴 */
+.main-menu {
+  display: flex;
+  width: 600px;
+  background-color: yellow;
+  margin-right: 15px;
+}
+.main-menu > li {
+  width: calc(100% / 4);
+  text-align: center;
+  background-color: aquamarine;
+  position: relative;
+}
+.main-menu > li > a {
+  background-color: azure;
+  display: block;
+  padding: 10px 0;
+}
+/* 서브메뉴 */
+.sub-menu {
+  background-color: rgb(255, 166, 166);
+  width: 100%;
+  position: absolute;
+  top: 42;
+  left: 0;
+  display: none;
+}
+.sub-menu > li > a {
+  padding: 10px 0;
+  background-color: aquamarine;
+  display: block;
+}
+/* 호버영역 */
+.main-menu:hover .sub-menu {
+  display: block;
+}
+.main-menu > li:hover > a {
+  background-color: rgb(169, 233, 233);
+}
+.sub-menu > li:hover > a {
+  background-color: rgb(49, 214, 159);
+}
+/* 이미지슬라이드 영역 */
+.areaB {
+  background-color: rgb(184, 122, 241);
+  width: 1200px;
+  height: 300px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 400px;
+}
+/* 중단 */
+.areaC {
+  background-color: rgb(155, 63, 63);
+  width: 1200px;
+  height: 200px;
+  margin: 0 auto;
+  display: flex;
+}
+.text1 {
+  width: 400px;
+  background-color: beige;
+  text-align: center;
+  line-height: 200px;
+}
+.text2 {
+  width: 400px;
+  background-color: rgb(201, 201, 102);
+  text-align: center;
+  line-height: 200px;
+}
+.text3 {
+  width: 400px;
+  background-color: rgb(248, 248, 121);
+  text-align: center;
+  line-height: 200px;
+}
+/* 하단 */
+.areaD {
+  background-color: rgb(155, 63, 63);
+  width: 1200px;
+  height: 100px;
+  margin: 0 auto;
+  display: flex;
+}
+.text4 {
+  width: 200px;
+  background-color: beige;
+  text-align: center;
+  line-height: 100px;
+}
+.text5 {
+  width: 800px;
+  background-color: rgb(201, 201, 102);
+  text-align: center;
+  line-height: 100px;
+}
+.text6 {
+  width: 200px;
+  background-color: rgb(248, 248, 121);
+  text-align: center;
+  line-height: 100px;
+}
